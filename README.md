@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=F0F0F0&center=true&vCenter=true&width=800&lines=Md+Murtuza+Ali;I+build+things+from+0+%E2%86%92+1;AI+%C2%B7+Developer+Tools+%C2%B7+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=F0F0F0&center=true&vCenter=true&width=800&lines=Md+Murtuza+Ali;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools" alt="Typing SVG" />
 
 <br>
 
@@ -18,43 +18,71 @@
 
 <br>
 
-```text
-┌─────────────────────────────────────────────────────────────────┐
-│                                                                 │
-│   $ cat /etc/murtuza                                            │
-│                                                                 │
-│   builder        → software engineer + co-founder               │
-│   obsessed_with → AI systems, developer tools, real-time tech  │
-│   philosophy     → build → ship → break → fix → repeat         │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
-```
-
-<br>
-
 <div align="center">
 
-**Currently building:** AI-native software & developer tooling
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   high agency     → figure it out                            │
+│   taste           → build what matters                       │
+│   judgment        → know what's worth shipping               │
+│   AI              → multiply the output                      │
+│                                                              │
+│   build → ship → learn → iterate                             │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
 
 </div>
 
 <br>
 
----
+### `// what I care about`
 
-### `// what I'm into`
+I like exploring the edges between **AI, software, and emerging fields** — finding overlooked problems and turning them into useful technology.
+
+I'm drawn to niche problems where technology can create solutions that weren't practical before.
+
+I care about **what gets built, why it should exist, and whether it's actually useful** — not just whether it can be built.
+
+<br>
+
+### `// how I build`
 
 ```text
-AI agents              ████████████████████
-LLM systems             ███████████████████░
-Developer tooling       ███████████████████░
-Cloud infrastructure   ██████████████████░░
-Real-time systems       ██████████████████░░
+find an interesting problem
+          ↓
+      understand it
+          ↓
+      build quickly
+          ↓
+   use AI as leverage
+          ↓
+      ship it
+          ↓
+   develop better taste
+          ↓
+      iterate again
 ```
 
-I like working where **software engineering meets AI** — especially systems where models actually *do things* instead of just generating text.
+I value **agency, curiosity, technical depth, taste, and judgment**.
 
----
+AI makes building faster.
+
+It doesn't make **knowing what to build** any easier.
+
+<br>
+
+### `// currently`
+
+```text
+building      → AI-native software & developer tools
+exploring     → agents · RAG · context engineering
+interested in → systems · realtime · automation · emerging tech
+shipping      → continuously
+```
+
+<br>
 
 ### `// toolbox`
 
@@ -65,24 +93,31 @@ I like working where **software engineering meets AI** — especially systems wh
 </p>
 
 <p align="center">
-<sub>TypeScript · Python · React · Next.js · Node · PostgreSQL · Cloudflare · Docker · Linux</sub>
+
+<sub>
+TypeScript · JavaScript · Python · React · Next.js · Node.js · PostgreSQL · Cloudflare · Docker · Linux
+</sub>
+
 </p>
 
 <br>
 
 <p align="center">
 
-`LangGraph` · `LangChain` · `RAG` · `AI Agents` · `MCP` · `WebRTC`
+`AI Agents` · `LLMs` · `RAG` · `LangGraph` · `LangChain` · `MCP` · `WebRTC`
 
 </p>
 
----
+<br>
 
 ### `// a few signals`
 
 <div align="center">
 
-**3× Hackathon Winner**   ·   **IEEE Published**   ·   **Open Source**   ·   **Founder**
+**3× Hackathon Winner**   ·  
+**IEEE Published**   ·  
+**Open Source Contributor**   ·  
+**Founder**
 
 </div>
 
@@ -90,19 +125,9 @@ I like working where **software engineering meets AI** — especially systems wh
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=murtuza777&show_icons=true&hide_border=true&hide_title=true&count_private=true&rank_icon=github" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api?username=murtuza777&show_icons=true&hide_border=true&hide_title=true&count_private=true&rank_icon=github" height="160" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=murtuza777&hide_border=true" height="160"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<a href="https://github.com/murtuza777">
-<img src="https://komarev.com/ghpvc/?username=murtuza777&style=flat-square&color=grey" alt="profile views"/>
-</a>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=murtuza777&hide_border=true" height="160" />
 
 </div>
 
@@ -110,6 +135,14 @@ I like working where **software engineering meets AI** — especially systems wh
 
 <div align="center">
 
-<sub>still shipping.</sub>
+<img src="https://komarev.com/ghpvc/?username=murtuza777&style=flat-square&color=grey" alt="Profile views" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<sub>build something worth building.</sub>
 
 </div>
