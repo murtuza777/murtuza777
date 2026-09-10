@@ -1,8 +1,23 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=F0F0F0&center=true&vCenter=true&width=800&lines=Hey+it's+Md;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools" alt="Typing SVG" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=F0F0F0&center=true&vCenter=true&width=800&lines=Hey+it's+Md;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=000000&center=true&vCenter=true&width=800&lines=Hey+it's+Md;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools"
+  />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=1200&color=F0F0F0&center=true&vCenter=true&width=800&lines=Hey+it's+Md;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools"
+    alt="Typing SVG"
+  />
+</picture>
 
 <br>
+
+</div>
 
 <a href="https://www.linkedin.com/in/md-murtuza-ali-440074252">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
