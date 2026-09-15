@@ -110,7 +110,7 @@ shipping      → continuously
 <p align="center">
 
 <sub>
-TypeScript · JavaScript · Python · React · Next.js · Node.js · PostgreSQL · Cloudflare · Docker · Linux
+TypeScript · JavaScript · Python · React · Next.js · Node.js · PostgreSQL · Cloudflare · Docker · Linux 
 </sub>
 
 </p>
@@ -129,10 +129,8 @@ TypeScript · JavaScript · Python · React · Next.js · Node.js · PostgreSQL 
 
 <div align="center">
 
-**3× Hackathon Winner**   ·  
-**IEEE Published**   ·  
+**3× Hackathon Winner**  ·  
 **Open Source Contributor**   ·  
-**Founder**
 
 </div>
 
