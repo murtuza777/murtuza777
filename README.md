@@ -1,94 +1,91 @@
 <div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1100&color=F0F0F0&center=true&vCenter=true&width=820&lines=Md+Murtuza+Ali+%E2%80%94+AI+Software+Engineer;Co-founder+%26+engineering+lead+%40+Mindalike;I+build+agents+that+prove+their+own+work;0+%E2%86%92+1+%E2%86%92+production"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1100&color=111111&center=true&vCenter=true&width=820&lines=Md+Murtuza+Ali+%E2%80%94+AI+Software+Engineer;Co-founder+%26+engineering+lead+%40+Mindalike;I+build+agents+that+prove+their+own+work;0+%E2%86%92+1+%E2%86%92+production"
-  />
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1100&color=F0F0F0&center=true&vCenter=true&width=820&lines=Md+Murtuza+Ali+%E2%80%94+AI+Software+Engineer;Co-founder+%26+engineering+lead+%40+Mindalike;I+build+agents+that+prove+their+own+work;0+%E2%86%92+1+%E2%86%92+production"
-    alt="Md Murtuza Ali — AI Software Engineer"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1200&color=F0F0F0&center=true&vCenter=true&width=820&lines=Hey%2C+I%27m+Md+Murtuza+Ali;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1200&color=111111&center=true&vCenter=true&width=820&lines=Hey%2C+I%27m+Md+Murtuza+Ali;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1200&color=F0F0F0&center=true&vCenter=true&width=820&lines=Hey%2C+I%27m+Md+Murtuza+Ali;I+build+things+from+0+%E2%86%92+1+%E2%86%92+production;AI+%C2%B7+Agents+%C2%B7+Developer+Tools" alt="Hey, I'm Md Murtuza Ali" />
 </picture>
 
-<sub>Hyderabad, India · agents · RAG · context engineering · developer tools</sub>
+<br>
+
+<a href="https://murtuza-dev.vercel.app"><img src="https://img.shields.io/badge/portfolio-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/md-murtuza-ali-440074252"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/MdMurtuzaali777"><img src="https://img.shields.io/badge/@MdMurtuzaAli-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+<a href="mailto:mdmurtuzaali777@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br><br>
 
-<a href="https://murtuza-dev.vercel.app"><img src="https://img.shields.io/badge/portfolio-murtuza--dev-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/md-murtuza-ali-440074252"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/MdMurtuzaali777"><img src="https://img.shields.io/badge/@MdMurtuzaali777-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-<a href="mailto:mdmurtuzaali777@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://murtuza-dev.vercel.app/Resume_MMA_AI_Engineer.pdf"><img src="https://img.shields.io/badge/resume-PDF-444444?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=1600&pause=2500&color=58A6FF&center=true&vCenter=true&width=640&multiline=true&height=170&lines=high+agency+%E2%86%92+figure+it+out;taste+%E2%86%92+build+what+matters;judgment+%E2%86%92+know+what%27s+worth+shipping;AI+%E2%86%92+multiply+the+output;build+%E2%86%92+ship+%E2%86%92+learn+%E2%86%92+iterate+%E2%86%BA" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=1600&pause=2500&color=0969DA&center=true&vCenter=true&width=640&multiline=true&height=170&lines=high+agency+%E2%86%92+figure+it+out;taste+%E2%86%92+build+what+matters;judgment+%E2%86%92+know+what%27s+worth+shipping;AI+%E2%86%92+multiply+the+output;build+%E2%86%92+ship+%E2%86%92+learn+%E2%86%92+iterate+%E2%86%BA" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=1600&pause=2500&color=58A6FF&center=true&vCenter=true&width=640&multiline=true&height=170&lines=high+agency+%E2%86%92+figure+it+out;taste+%E2%86%92+build+what+matters;judgment+%E2%86%92+know+what%27s+worth+shipping;AI+%E2%86%92+multiply+the+output;build+%E2%86%92+ship+%E2%86%92+learn+%E2%86%92+iterate+%E2%86%BA" alt="high agency → figure it out · taste → build what matters · judgment → know what's worth shipping · AI → multiply the output" />
+</picture>
 
 </div>
 
 <br>
 
-```yaml
-whoami:
-  name:      Md Murtuza Ali
-  role:      AI Software Engineer · Co-founder & engineering lead @ Mindalike
-  building:  multiplayer AI workspace + open-source agent tooling
-  exploring: agents · RAG · context engineering · realtime systems
-  signals:   Zerobase S4 (1 of 20 founders) · NVIDIA Inception · IEEE ICoECIT 2026 · 3× hackathon winner
-  open_to:   AI engineer · software engineer · forward deployed engineer
-```
+### `// what I care about`
 
-### `// how I build`
+I like exploring the edges between **AI, software, and emerging fields** — finding overlooked problems and turning them into useful technology.
 
-```text
-verify, don't trust     →  agent output is proven in a real browser before it merges
-bound every agent       →  budget caps, scoped consent, circuit breakers, rollback
-ship to real users      →  219 beta users, a live client deployment taking orders
-test the boring parts   →  contracts, rate limits, validation, regression replay
-```
+I'm drawn to niche problems where technology can create solutions that weren't practical before.
 
-AI makes building faster. It doesn't make **knowing what to build** any easier — that part is still the job.
+I care about **what gets built, why it should exist, and whether it's actually useful** — not just whether it can be built.
 
 <br>
 
-### `// selected work`
+### `// how I build`
 
-| Project | What it is | Engineering highlights | Stack |
-|---|---|---|---|
-| **[Mindalike](https://murtuza-dev.vercel.app/work/mindalike)** | Multiplayer AI workspace where builders work with AI agents and bring in people. Co-founded, leading engineering since 2024. | Canvas agent runtime on LangGraph with tool calling, metered usage and budget caps · scoped, time-limited, revocable agent consent · 219 pre-launch beta users | TypeScript · React · Next.js · LangGraph · WebRTC · OAuth · AWS |
-| **[Contexer](https://github.com/murtuza777/contexer-agent)** | Open-source agent that owns "done": turns a goal into an approved acceptance contract and proves coding-agent output in a real browser. | Drives Claude Code / Codex / OpenCode · Chromium-proven checks · bounded self-repair + snapshot rollback · circuit breakers · hashed contracts · LLM-free regression replay · GitHub Action merge gate | Python · LangGraph · Pydantic · Playwright · GitHub Actions |
-| **[BurryAI](https://github.com/murtuza777/BurryAI)** | Agentic finance copilot for students. | RAG on Cloudflare Vectorize · 6 deterministic tools · multi-model routing · JWT auth, rate limiting, Zod validation · 41 Vitest tests | TypeScript · Cloudflare Workers · Vectorize |
-| **[DGFT ITC(HS) Assistant](https://github.com/murtuza777/dgft_rag_chatbot)** | Cited RAG assistant for Indian tariff classification. | Every answer grounded in a cited tariff line | Next.js 16 · Hono · Cloudflare Workers |
-| **[WindDesk](https://github.com/murtuza777/zs6c78z)** · [live](https://zs6c78z.vercel.app/) | Day-ahead wind forecasts for a GB utility's procurement desk. | Forecast at gate closure vs actual wind · stale-feed warnings | Python · FastAPI · React |
-| **[HealthCare.Ai](https://github.com/murtuza777/HealthCare.Ai)** | AI health monitoring platform for early disease detection. | Basis of an IEEE ICoECIT 2026 paper I co-authored | FastAPI · React · PostgreSQL · Docker |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=1800&pause=2500&color=8B949E&center=false&vCenter=true&width=620&multiline=true&height=140&lines=find+an+interesting+problem;%E2%86%92+understand+it+%E2%86%92+build+quickly;%E2%86%92+use+AI+as+leverage+%E2%86%92+ship+it;%E2%86%92+develop+better+taste+%E2%86%92+iterate+again+%E2%86%BA" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=1800&pause=2500&color=57606A&center=false&vCenter=true&width=620&multiline=true&height=140&lines=find+an+interesting+problem;%E2%86%92+understand+it+%E2%86%92+build+quickly;%E2%86%92+use+AI+as+leverage+%E2%86%92+ship+it;%E2%86%92+develop+better+taste+%E2%86%92+iterate+again+%E2%86%BA" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=1800&pause=2500&color=8B949E&center=false&vCenter=true&width=620&multiline=true&height=140&lines=find+an+interesting+problem;%E2%86%92+understand+it+%E2%86%92+build+quickly;%E2%86%92+use+AI+as+leverage+%E2%86%92+ship+it;%E2%86%92+develop+better+taste+%E2%86%92+iterate+again+%E2%86%BA" alt="find a problem → understand it → build quickly → use AI as leverage → ship it → develop better taste → iterate" />
+</picture>
 
-<sub>Also shipped: <b>SkillSet.ai</b> (Cloudflare Queues re-indexing, Durable Objects) and a production ordering platform for <b>Al Arabian Café</b>, scoped with the owner and live: Google Maps delivery, UPI payments, auth, real-time order tracking, admin dashboard.</sub>
+I value **agency, curiosity, technical depth, taste, and judgment**.
+
+AI makes building faster. It doesn't make **knowing what to build** any easier.
+
+<br>
+
+### `// currently`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=1400&color=58A6FF&center=false&vCenter=true&width=660&lines=building+%E2%86%92+AI-native+software+%26+developer+tools;exploring+%E2%86%92+agents+%C2%B7+RAG+%C2%B7+context+engineering;interested+in+%E2%86%92+systems+%C2%B7+realtime+%C2%B7+automation;shipping+%E2%86%92+continuously" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=1400&color=0969DA&center=false&vCenter=true&width=660&lines=building+%E2%86%92+AI-native+software+%26+developer+tools;exploring+%E2%86%92+agents+%C2%B7+RAG+%C2%B7+context+engineering;interested+in+%E2%86%92+systems+%C2%B7+realtime+%C2%B7+automation;shipping+%E2%86%92+continuously" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=1400&color=58A6FF&center=false&vCenter=true&width=660&lines=building+%E2%86%92+AI-native+software+%26+developer+tools;exploring+%E2%86%92+agents+%C2%B7+RAG+%C2%B7+context+engineering;interested+in+%E2%86%92+systems+%C2%B7+realtime+%C2%B7+automation;shipping+%E2%86%92+continuously" alt="building AI-native software & developer tools" />
+</picture>
 
 <br>
 
 ### `// toolbox`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,nodejs,fastapi,postgres,cloudflare,docker,aws,githubactions,vercel,linux,git&perline=7" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,fastapi,postgres,cloudflare,docker,aws,vercel,githubactions,linux,git&perline=8" alt="Tech stack" />
 </p>
 
-<p align="center">
-  <code>LangGraph</code> · <code>LangChain</code> · <code>MCP</code> · <code>RAG</code> · <code>Multi-model routing</code> · <code>Playwright</code> · <code>WebRTC</code> · <code>Hono</code> · <code>Pydantic</code> · <code>Zod</code> · <code>Vitest</code>
-</p>
+```text
+languages   →  TypeScript · JavaScript · Python
+frontend    →  React · Next.js
+backend     →  Node.js · FastAPI · Hono · PostgreSQL · REST
+ai          →  LLMs · AI Agents · RAG · LangGraph · LangChain · MCP · multi-model routing
+infra       →  Cloudflare Workers · Vectorize · Queues · Durable Objects · Docker · AWS · Vercel
+realtime    →  WebRTC
+quality     →  Playwright · Vitest · Pydantic · Zod · GitHub Actions
+```
 
 <br>
 
-### `// recognition`
+### `// a few signals`
 
-- **Zerobase Season 4** — one of 20 founders selected globally, Seoul (2026)
-- **NVIDIA Inception** — approved for Capital Connect
-- **IEEE ICoECIT 2026** — co-author
-- **3× hackathon winner** — Hack-O-Mania 2023 (1st of 99 teams) · TechXcelerate 2024, BITS Pilani · Datanyx
+<div align="center">
+
+**3× Hackathon Winner** · **Open Source Contributor**
+
+</div>
 
 <br>
-
-### `// activity`
 
 <div align="center">
 
@@ -109,16 +106,16 @@ AI makes building faster. It doesn't make **knowing what to build** any easier �
   <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/murtuza777/murtuza777/output/github-snake.svg" />
 </picture>
 
-</div>
-
-<br>
-
-<div align="center">
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=murtuza777&style=flat-square&color=grey" alt="Profile views" />
 
 <br><br>
 
-<sub>build something worth building.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=2500&color=8B949E&center=true&vCenter=true&width=420&lines=build+something+worth+building." />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=2500&color=57606A&center=true&vCenter=true&width=420&lines=build+something+worth+building." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=2500&color=8B949E&center=true&vCenter=true&width=420&lines=build+something+worth+building." alt="build something worth building." />
+</picture>
 
 </div>
