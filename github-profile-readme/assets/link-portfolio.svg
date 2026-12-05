@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121.85714285714286 40" width="122" height="40" role="img" aria-label="portfolio">
-<title>portfolio</title>
-<style>
-.ink{stroke:#E3EEF9} .soft{stroke:#A9C4E2} .dim{stroke:#6F93BD} .amb{stroke:#F5B841}
-path,line,rect.o,circle.o,polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}
-
-@media (prefers-reduced-motion: reduce){*{animation:none!important}.pl{stroke-dashoffset:0!important}.hide-rm{display:none}}</style>
-<rect x="0.5" y="0.5" width="120.85714285714286" height="39" rx="6" fill="#0F2D52" stroke="#6F93BD"/><g class="ink" stroke-width="1.3"><path d="M28.5 16.8 L28.5 29.8 M28.5 18.7 L29.7 17.5 L31.0 16.8 L32.8 16.8 L34.0 17.5 L35.3 18.7 L35.9 20.5 L35.9 21.8 L35.3 23.6 L34.0 24.9 L32.8 25.5 L31.0 25.5 L29.7 24.9 L28.5 23.6 M42.7 16.8 L41.5 17.5 L40.2 18.7 L39.6 20.5 L39.6 21.8 L40.2 23.6 L41.5 24.9 L42.7 25.5 L44.6 25.5 L45.8 24.9 L47.0 23.6 L47.7 21.8 L47.7 20.5 L47.0 18.7 L45.8 17.5 L44.6 16.8 L42.7 16.8 M52.0 16.8 L52.0 25.5 M52.0 20.5 L52.6 18.7 L53.9 17.5 L55.1 16.8 L57.0 16.8 M60.7 12.5 L60.7 23.0 L61.3 24.9 L62.5 25.5 L63.8 25.5 M58.8 16.8 L63.1 16.8 M71.2 12.5 L70.0 12.5 L68.7 13.1 L68.1 15.0 L68.1 25.5 M66.2 16.8 L70.6 16.8 M77.4 16.8 L76.1 17.5 L74.9 18.7 L74.3 20.5 L74.3 21.8 L74.9 23.6 L76.1 24.9 L77.4 25.5 L79.2 25.5 L80.5 24.9 L81.7 23.6 L82.3 21.8 L82.3 20.5 L81.7 18.7 L80.5 17.5 L79.2 16.8 L77.4 16.8 M86.7 12.5 L86.7 25.5 M91.0 12.5 L91.6 13.1 L92.2 12.5 L91.6 11.9 L91.0 12.5 M91.6 16.8 L91.6 25.5 M99.0 16.8 L97.8 17.5 L96.6 18.7 L96.0 20.5 L96.0 21.8 L96.6 23.6 L97.8 24.9 L99.0 25.5 L100.9 25.5 L102.1 24.9 L103.4 23.6 L104.0 21.8 L104.0 20.5 L103.4 18.7 L102.1 17.5 L100.9 16.8 L99.0 16.8"/></g><circle cx="15" cy="20" r="2.2" fill="#F5B841"/>
-</svg>
